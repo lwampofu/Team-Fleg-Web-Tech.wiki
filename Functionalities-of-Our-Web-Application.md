@@ -1,15 +1,15 @@
 ## **The Functionalities to be exhibited on our Web Application are as follows:**
 
-**### * Allow customers to book appointments **
+****### * Allow customers to book appointments ****
 
-**### * Customer Feedback **
+****### * Customer Feedback ****
 
-**### * Showcase of works **
+****### * Showcase of works ****
 
-**###  * Advertisement of car wash products **
+****###  * Advertisement of car wash products ****
 
-**### * Auto-response confirmation of bookings **
+****### * Auto-response confirmation of bookings ****
 
-**### * Optional Customer Sign Up for additional benefits  **
+****### * Optional Customer Sign Up for additional benefits  ****
 
-**### * Services offered and their prices.**
+****### * Services offered and their prices.****
